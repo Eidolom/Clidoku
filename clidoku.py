@@ -210,7 +210,7 @@ def get_user_input():
 # Main game loop
 def main():
     print("\n" + "=" * 40)
-    print("       WELCOME TO SUDOKU!")
+    print("       WELCOME TO CLIDOKU!")
     print("=" * 40)
     
     # Ask player to choose difficulty
